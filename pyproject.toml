@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "creatorkit"
+version = "0.1.0"
+description = "Preview silence, cut media locally and export editable Premiere timelines"
+readme = "README.md"
+requires-python = ">=3.11"
+license = "MIT"
+dependencies = ["typer>=0.16", "rich>=13"]
+
+[project.scripts]
+creatorkit = "creatorkit.cli:app"
+
+[project.urls]
+Repository = "https://github.com/TravelInterlocuttor/CreatorKit"
+Issues = "https://github.com/TravelInterlocuttor/CreatorKit/issues"
+
+[tool.ruff.lint]
+extend-select = ["I", "B"]
+
+[tool.ruff.lint.flake8-bugbear]
+extend-immutable-calls = ["typer.Argument", "typer.Option"]
