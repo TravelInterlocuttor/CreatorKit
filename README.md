@@ -1,5 +1,9 @@
 # CreatorKit
 
+![CreatorKit — Cut silence. Keep the original.](docs/creatorkit.png)
+
+[Editing guide](docs/guide.md) · [Test runs](https://github.com/TravelInterlocuttor/CreatorKit/actions/workflows/tests.yml) · [Contributing](CONTRIBUTING.md)
+
 Find long pauses in a recording, review the proposed cuts and make a shorter
 rough cut or an editable timeline. CreatorKit runs locally using FFmpeg.
 No accounts, API keys, uploads or network calls are needed during processing.
@@ -15,8 +19,14 @@ Install FFmpeg with your package manager and open a fresh terminal.
 | Debian or Ubuntu | `sudo apt update && sudo apt install ffmpeg` |
 | Windows with winget | `winget install Gyan.FFmpeg` |
 
-Check that both `ffmpeg -version` and `ffprobe -version` work. Open the
-CreatorKit directory containing `pyproject.toml` in your terminal.
+Check that both `ffmpeg -version` and `ffprobe -version` work. Get the source from GitHub and enter the project directory.
+
+```sh
+git clone https://github.com/TravelInterlocuttor/CreatorKit.git
+cd CreatorKit
+```
+
+Alternatively, [download the source ZIP](https://github.com/TravelInterlocuttor/CreatorKit/archive/refs/heads/main.zip), extract it and open the directory containing `pyproject.toml` in your terminal.
 
 **macOS and Linux**
 
